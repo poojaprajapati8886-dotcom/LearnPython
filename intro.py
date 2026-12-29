@@ -68,7 +68,22 @@
 
 # 9. convert rupees to dollars.
 
-rupees= int(input("Enter Rupees : "))
-dollar= int(input("Enter Dollar : "))
+# rupees= float(input("Please Enter Rupees : "))
+# dollars= rupees / 64
 
+# print(f"Convert Rupees to Dollars: {dollars}")
+
+# 10. convert seconds to hours
+
+# second=int(input("Enter Seconds:"))
+# hours= second / 3600
+# print(f"Convert Seconds to Hours: {hours}")
+
+# 11. swap two variables without using a third variable.
+# x= int(input("Enter First Number:"))
+# y= int(input("Enter Second Number:"))
+# x= x+y
+# y= x-y
+# x= x-y
+# print(f"After swap: First Number:{x} Second Number:{y}")
 

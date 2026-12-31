@@ -23,3 +23,12 @@
     # print("divisible are not by 5")
 
 
+# 4. Write a Python program to find number is positive, negative or zero.
+
+num=int(input("Enter Any Number:"))
+if num > 0:
+    print("Number is positive")
+elif num < 0:
+    print("Number is negative")
+else:
+    print("Number is zero")
